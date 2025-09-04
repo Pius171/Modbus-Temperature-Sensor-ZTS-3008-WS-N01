@@ -1,5 +1,4 @@
 # Modbus-Temperature-Sensor-ZTS-3008-WS-N01
-Here’s a detailed markdown documentation for your **Arduino Uno + MAX485 + Modbus Temperature Sensor** setup.
 
 ---
 
